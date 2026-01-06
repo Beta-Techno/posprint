@@ -1,0 +1,39 @@
+{
+  "store_name": "Nick's Coffee Shop",
+  "store_address": "123 Main Street, Anytown USA",
+  "store_phone": "(555) 123-4567",
+  "order_id": "ORD-2026-001",
+  "cashier": "Alice",
+  "date": "2026-01-05 19:30:00",
+  "items": [
+    {
+      "qty": 2,
+      "name": "Espresso",
+      "price": 3.50
+    },
+    {
+      "qty": 1,
+      "name": "Cappuccino",
+      "price": 4.50
+    },
+    {
+      "qty": 1,
+      "name": "Croissant",
+      "price": 3.00
+    },
+    {
+      "qty": 3,
+      "name": "Chocolate Chip Cookie",
+      "price": 2.50
+    }
+  ],
+  "subtotal": 18.00,
+  "tax": 1.44,
+  "discount": 0,
+  "total": 19.44,
+  "payment_method": "Credit Card",
+  "amount_paid": 20.00,
+  "change": 0.56,
+  "footer_message": "Thank you for your visit!",
+  "footer_message_2": "Visit us online: nickcoffee.com"
+}
